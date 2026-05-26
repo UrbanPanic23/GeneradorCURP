@@ -1,0 +1,15 @@
+package clase;
+import java.sql.*;
+
+public class Conexion {
+    //Conexión Local
+    public static Connection conectar(){
+        try {
+            Connection cn = DriverManager.getConnection("jdbc:mysql://localhost/bd_curp", "root", "");
+            return cn;
+        } catch (SQLException e) {
+            System.out.println("Error en conexión local " + e);
+        }
+        return (null);
+    }
+}
